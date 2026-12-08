@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-08",
+ "items": [
+  {
+   "cultivo": "frutos_rojos",
+   "seccion": "mercado",
+   "pais": "Internacional",
+   "importancia": 4,
+   "titular": "Kosovo cierra temporada récord de frambuesas con precios de exportación fuertes",
+   "resumen": "El sector de frambuesas de Kosovo cierra una temporada récord con precios de exportación elevados.",
+   "fuente": "FreshPlaza",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZFI1cVZHVl85ckVuS2pqUHo4bDhpaGdWMmRvUzVRdDZjZnFmdWdOVEdNWDNZUkNLSTdRVXJHNThnajUxUmRwTWFsZkZuOW02WHdTaWVhMVY0RWU1STB4SXdKNVN4bjdDYnlTM2tMUGFOSGJ6WmtHbDFWODVKeHlwUjhXMHRIRTFGeUdMczk3RnYxZ01xcTMzS0lybUhfX1lVWFE3c1JvdmdLTnRTVmFaT3VGNjdDODZ3SDVJN2tGWTh2LVlCWHhn?oc=5",
+   "publicado": "2026-12-08T13:25:18+00:00"
+  },
+  {
+   "cultivo": "frutos_rojos",
+   "seccion": "innovacion",
+   "pais": "España",
+   "importancia": 4,
+   "titular": "WWF y Espigoladors estudian cómo las exigencias de aspecto provocan pérdidas de fresas y arándanos en el campo",
+   "resumen": "El estudio de WWF y Espigoladors investiga cómo los requisitos de aspecto generan pérdidas en la producción de fresas y arándanos.",
+   "fuente": "ECOticias.com",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQamw3a0RLa1hLTlViR1NmVU9TaW1uNDRnLXBqQzQ0STJyMzBTck5LZWhNQUt2LVhneXkzU2ZSTm42UHNZbUtkOS1FR3h1eTRHenBjRFFhTVpFc2RwaWY1d2RUc1FWdkw3Z2JEU2g2NFVqd3dFb0QtYVZWd015dFJrTW1SLXNXUDAxTXVjaENXWWRNSjhXcWhLVHRkbEJETnhrVWc?oc=5",
+   "publicado": "2026-12-07T09:23:48+00:00"
+  },
+  {
+   "cultivo": "frutos_rojos",
+   "seccion": "mercado",
+   "pais": "España",
+   "importancia": 4,
+   "titular": "Marruecos sostiene el liderazgo exportador de España al aportar el 58% del arándano importado por Andalucía",
+   "resumen": "El arándano marroquí representa el 58% de las importaciones de Andalucía, manteniendo el liderazgo exportador en la región.",
+   "fuente": "Le360",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPc0xyMFkxb0lNam9pQ3lpeEo5ejdrWmZXVlN1QTdEa2JleDJFSFo5dEVMb1c5Tm00QlVCaVVFN09uYkphX0VLT1M3cy1NQXRJTERxVGFKR3lLWUFVcjhqRWd4ZDg5SnBQalB6b0tHbTJ2UmlxYWpidzlCSUhuRGQ4RG1xQU90LUJnZEhfZklCNVROYVNzNjczTzNHMVA2N0l2UnZoa05USk9tOXFVZENXYkVHWlpoTjBUOS1mZnV4c0ItdWlQdVBCM2tHbDdVOWR1eHJkVzF6bTFTTWhvZjVDbFlBSW5lZnRt?oc=5",
+   "publicado": "2026-12-07T09:06:00+00:00"
+  },
+  {
+   "cultivo": "citricos",
+   "seccion": "actualidad",
+   "pais": "España",
+   "importancia": 3,
+   "titular": "Sector cítrico español lanza campaña navideña en Reino Unido",
+   "resumen": "El sector cítrico español lanza una campaña navideña en el Reino Unido.",
+   "fuente": "Wisevoter",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeHZLZ01URVNBUUJOZzU4V2ExWUVzakRVcUJuTS1waTN1MzNhNTd4ZkN1eEh5T1hDalFIaG40dkl1SV9kaENHWVAxWDJuX2E4bktxMXJKVGZvdlFpdW9WUHlWdkpPRkg5ckQ3QXUzY1owTFozR1UxV0Q5VXRzQ3NINw?oc=5",
+   "publicado": "2026-12-08T13:24:00+00:00"
+  },
+  {
+   "cultivo": "frutos_rojos",
+   "seccion": "actualidad",
+   "pais": "España",
+   "importancia": 3,
+   "titular": "El acebo soriano encara la Navidad con una \"espectacular\" cosecha de frutos rojos",
+   "resumen": "El acebo de Soria se prepara para la Navidad con una cosecha de frutos rojos que califica de espectacular.",
+   "fuente": "Diario de Castilla y León",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQzZxQm9FZ0xPTXd5anpaYi1PRlBYNEJPaGRRb19TRGdoRVRDbFhldXczR3Rad2tNUW5KSEk5a3ZWQXhyM21OMUhqNVVEWk1PMzdJeW9IRzdCeTFwOThBNVJCM2pkN21PY1VoZUNjRmFfbS0waHM1SEY4NVJjdTZtMlRXazIwc2JTSHlFeXoyZ185NkpjeVhoWnRkWVd2UXJDZVFIWDlzNmM3U3k3ckx0WGNkRkRuV3g1Z0NJLXBNWmVFZEc4Wm53c184Q2tROWprYjRyMlNXUjJldE8zN3RfdG00TdIB6AFBVV95cUxNblZfVGM3WWgtaVdldHN2S3FNYUpxTF9YX1Nmd0szVm0xam05VUtYZWtoWmlmQlAtNnJXRnZSdnZOOTY5SzdyaG04bzNubFE3UDgzcUV0WWVOSkZQSjV1U3paNGFOV2Q5bGNoVmt4VzhrNzA5SWZMckRNd2VGOEVxYk5OdHo1Sk1VazNYRmI4cEt4REYxbkZNLXlPUFVYenVkN2gxbHNhSGROcGMyMllVQ0cwdFFUNlM2YmVXTnNYMEtmaWJrSmR2czlyc3pmdFdhS1ozbEVLZ29iOXdpbmVlOF9sSGhYTHpi?oc=5",
+   "publicado": "2026-12-07T17:25:36+00:00"
+  },
+  {
+   "cultivo": "frutos_rojos",
+   "seccion": "mercado",
+   "pais": "Internacional",
+   "importancia": 3,
+   "titular": "Aumenta la demanda de fresas grandes antes de los mercados navideños",
+   "resumen": "La demanda de fresas grandes vuelve a crecer antes de los mercados navideños.",
+   "fuente": "FreshPlaza",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSHNVdnNlLWN5NEk1VE51cVRDUXRPaU9lS1k0SHhDMjM0NVhHcVF5UDdxa3RtTHdoMHIwSG9pSzhMVlJSMk9idXpuSXpKQzdTZHVzRnc1cVF5eUoxTkhtcWhtWVJGSlhJRVZKbmhHdnBFMEtBZnZfeklIMXRMd0VfWFcyYTk2bHRsZ0NrMGVlS0RnSFczLUlvaV9BWlZJaXFMVkVQbFNJeTBfS3dLUjd2YUNWVTY2RUkxakN1MHRhZm84bzIzbHc?oc=5",
+   "publicado": "2026-12-07T16:35:20+00:00"
+  }
+ ],
+ "ia": true,
+ "email_sent": true
+}
