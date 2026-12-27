@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-27",
+ "items": [
+  {
+   "cultivo": "frutos_rojos",
+   "seccion": "actualidad",
+   "pais": "España",
+   "importancia": 4,
+   "titular": "El sector de la fresa en Huelva: campaña marcada por la sequía",
+   "resumen": "La campaña de fresas en Huelva se ha visto afectada por la sequía, según informa La Bandera.",
+   "fuente": "La Bandera",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB4b3h1eWNIWUxUbjU2Q3JtajNSWEw3YUtDRUk0QjZCZHJUR1BVTjlQdWhHY2xZcm9YdU5HOGpOQ0ZrWWFtbUhySG1LZkdOTFI2OXZHX0lMQ01rNm1lQ3ZQeENqcw?oc=5",
+   "publicado": "2026-12-26T16:18:41+00:00"
+  },
+  {
+   "cultivo": "uva",
+   "seccion": "mercado",
+   "pais": "España",
+   "importancia": 3,
+   "titular": "San Juan concretó una nueva exportación de uva de mesa a Rusia",
+   "resumen": "San Juan ha confirmado una nueva exportación de uva de mesa hacia el mercado ruso.",
+   "fuente": "Si San Juan",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPT3R6X2k0OEtVMFB1ZXd5bTJXOHJwSjRJR1hnbU9xbndxQXZQYTdGc0xLdHR4VTZwVm5JZHpBaTREQy1LTjZ1QXVqSTE1NEdhYW9lMUNoaF9DaWIwM1hxOXkxZ2lkMnhMNTgyZEt4SmNxZWdpaDU5X3pYd3NtVGNOUDRyUWRRaXJXb202a0FoNGppQkhZQXRFa25sUHFrTGs2OGdMa3QtYVlGck80SzNjTTNrdjM4cGxNbGfSAb8BQVVfeXFMTmNSckpMc1hDS1ZpLUxTbWN2dEdTb0MydDc2RnRzUk9mN1dUMU5WS3Rfckk1LU9GYmVEckstR3hWUjNselVibGxqWFkzYkVUeFFvb3JzSmpRQ2hpWTRTdmI1WUgyMUlHcEh5aWxEZGxTaFpRY3pXNzJSbjJodlBrck5PTnBZdU9YempKTG1HWnRyYkY4b2REc2J3TnBaOUtmaV9CVUhTd0tpNHBxMU9KZXd6M3NYa2gtQmJTZTIxanc?oc=5",
+   "publicado": "2026-12-26T13:40:00+00:00"
+  },
+  {
+   "cultivo": "citricos",
+   "seccion": "actualidad",
+   "pais": "España",
+   "importancia": 3,
+   "titular": "Defienden el dictamen contra la empresa Naranja-Mandarina",
+   "resumen": "Se defiende el dictamen que afecta a la empresa Naranja-Mandarina, según La Verdad Junín.",
+   "fuente": "La Verdad Junín",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOFhyM1h5QVlLbFdieVRZeDJRbXphZnNDRzEwS0g5NnlTeEhfM0daTU1iRnVnVk1wRnA5NTd2Mkd2c3UxOWZNUnJITUs5YmpDZnV2MmJjMWtBdzN1VzJ0TFlTUEx5ZzZkTVgtU240RVlaY0N0bThiZVc5R2Q0eDFpaFZHQ2pyMjZNa2xkODN3?oc=5",
+   "publicado": "2026-12-26T10:20:33+00:00"
+  },
+  {
+   "cultivo": "citricos",
+   "seccion": "actualidad",
+   "pais": "España",
+   "importancia": 3,
+   "titular": "Menos pequeños cítricos foráneos en el primer trimestre de campaña",
+   "resumen": "En el primer trimestre de campaña se registró una disminución de los pequeños cítricos foráneos.",
+   "fuente": "castellonaldia.elmundo.es",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWVRNVW9BS1RGSHhFM1lwaGpaNG5ObUVkMmwxTm43dXNSdHB2d3FXMTdfV0h5NEpCLW9EUlVNOU1DbmlnblY4YVNBVGV3SlpTRmFKZnl2NjRtbWUtSTY3WnJSUGctV0xzN3JYTjJ1M0YwX04tX1VaRVpsckVNZmM5ejRkUEZPMzNNWGFuMk9iRGRtejlnS3owM0h5OUd0ZjRYQjRpaFJ2U2JEWF9wU0pxNndnUXh3VzVxeXNCSnJDQ3g5cER2WXRwVDFJUTU?oc=5",
+   "publicado": "2026-12-26T07:00:00+00:00"
+  },
+  {
+   "cultivo": "citricos",
+   "seccion": "actualidad",
+   "pais": "España",
+   "importancia": 3,
+   "titular": "La competencia de Sudáfrica, Turquía y Egipto merma la actual campaña citrícola en Gandia y el resto de la Safor",
+   "resumen": "La competencia de Sudáfrica, Turquía y Egipto está reduciendo la campaña citrícola en Gandía y la Safor.",
+   "fuente": "Levante-EMV",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaWxMQmtLUDRuOHJFRGdzVXdxTjNoOHhIa2dUaDhWLXVuekpzUEstU2tCbk9qaXNGaHZWcjlxUkRjejhMdEdhbG5Fd2xNVXFoRkJZcXNDR2tjTXJPNXFpMGNsNEIwXzQwX3RQRnVLeEwzYzlaTmZmeThKU0Z4LVVpVGlncEhtb3JnZmZEeWoxbUNfQURyTENVWDZ2ZmYtenFIYV93MdIBqgFBVV95cUxNRjhrSU1fRjlmZlhNYXQ4RTBOc0xjRzNDb0tTZFU3cnBFR3RKOVRZMC1GczRLSFJCTUdGSFdvbXVnNEdpeG9PdFJfWS1rUjVSMENNaGVVbVRPcEhOaXpPaGpoSXJCT3p4QmdqeGdrSHVMdElaUkJSNEt4c1Q5T1RUNTFhb3FRNWxYVy1fSUsyTUdEVmxWMUlYemxwV2tKU2tkRVFKRVo3bklDQQ?oc=5",
+   "publicado": "2026-12-26T05:01:09+00:00"
+  },
+  {
+   "cultivo": "frutos_rojos",
+   "seccion": "interprofesional",
+   "pais": "España",
+   "importancia": 2,
+   "titular": "Seleccionan por primera vez trabajadores en Egipto para la campaña de Huelva",
+   "resumen": "Treinta y tres trabajadores egipcios fueron seleccionados para participar en la campaña de frutos rojos de Huelva, según la Asociación de Productores y Exportadores de la Fresa.",
+   "fuente": "www.valenciafruits.com",
+   "link": "https://valenciafruits.com/seleccionan-primera-vez-trabajadores-egipto-campanya-huelva/",
+   "publicado": "2026-12-26T06:02:00+00:00"
+  }
+ ],
+ "ia": true,
+ "email_sent": true
+}
