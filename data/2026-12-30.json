@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-30",
+ "items": [
+  {
+   "cultivo": "citricos",
+   "seccion": "actualidad",
+   "pais": "España",
+   "importancia": 4,
+   "titular": "El CGC alerta de que cada 15 meses entra una nueva plaga citrícola foránea: la última es la ‘Mosca blanca espinosa’ y España ya lleva 20 este siglo",
+   "resumen": "El CGC advierte que en España se detecta una nueva plaga citrícola cada 15 meses; la más reciente es la mosca blanca espinosa, sumando 20 plagas foráneas identificadas en este siglo que atacan naranjas, mandarinas, limones y pomelos.",
+   "fuente": "www.agroinformacion.com",
+   "link": "https://agroinformacion.com/el-cgc-alerta-de-que-cada-15-meses-entra-una-nueva-plaga-citricola-foranea-la-ultima-es-la-mosca-blanca-espinosa-y-espana-ya-lleva-20-este-siglo/",
+   "publicado": "2026-12-30T11:31:29+00:00"
+  },
+  {
+   "cultivo": "citricos",
+   "seccion": "innovacion",
+   "pais": "España",
+   "importancia": 3,
+   "titular": "El IVIA desarrolla tratamientos postcosecha con huesos de aguacate y manzanas de aclareo",
+   "resumen": "El IVIA ha creado tratamientos postcosecha a base de extractos de huesos de aguacate y manzanas que reducen hasta un 70 % las principales podredumbres que afectan a cítricos y ciruelas.",
+   "fuente": "www.valenciafruits.com",
+   "link": "https://valenciafruits.com/el-ivia-desarrolla-tratamientos-postcosecha-con-huesos-de-aguacate-y-manzanas-de-aclareo/",
+   "publicado": "2026-12-29T07:26:00+00:00"
+  }
+ ],
+ "ia": true,
+ "email_sent": true
+}
