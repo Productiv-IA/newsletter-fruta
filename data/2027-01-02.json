@@ -1,0 +1,40 @@
+{
+ "date": "2027-01-02",
+ "items": [
+  {
+   "cultivo": "citricos",
+   "seccion": "actualidad",
+   "pais": "España",
+   "importancia": 4,
+   "titular": "Las ayudas a la modernización agraria alcanzan más de 3.200 hectáreas de cítricos en la Comunitat Valenciana",
+   "resumen": "La Comunitat Valenciana incluye más de 3.200 hectáreas de cítricos dentro de las ayudas destinadas a la modernización agrícola.",
+   "fuente": "Castellon Información",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbmp3VXBFNlVWT19LVlgtelVoWVo2R0E4UHlXMGFwZ1BlWmRVZlVNME5vdkF6NTZTV1loR3ZNSl93R1g0cEpmdENITWF1NUx6MFhZeHpKR09qWHRhUFlxQ29NcTNXaGdTcGU4OUlWSENydnljNHFHQnFRQTJwWlAtWmtTUHdfc3hwSTdzbnk4WTE3b2NvaExYSVRUV0R0RUw2U0lNSnNJbDktR3NCb2RMVTFLa1ROZ2RyR0UzNXVB?oc=5",
+   "publicado": "2027-01-01T18:22:14+00:00"
+  },
+  {
+   "cultivo": "uva",
+   "seccion": "mercado",
+   "pais": "España",
+   "importancia": 4,
+   "titular": "El 95% de la uva Aledo llega a los mercados para Nochevieja",
+   "resumen": "La campaña de uva Aledo alcanza su punto culminante con el 95% de la producción ya situada en los canales comerciales para las fiestas de fin de año.",
+   "fuente": "La Verdad",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMjZQUXpOWkZKekNsYWpTcHctclVFa09SQklQLWtBSFg1WW1iT3ZOelBaZjFnazJ2Mm5ZdTg4R2Nqd3pSTXVfMl9wMGxRVnJSemVmMS1OTFRSUXFib2pVc1JhY21IMlV1XzhtaVAyMW9lU3kwc1hoTENYUXF3Rlc2c2JudS1OWWFW0gGOAUFVX3lxTE9pb3V5cGFJeWFtTTE2YVFpejhSMGVDczJpQk5FSnRuSm9XdUFPT05hVlV3b0t4Q3lQV1FtM2N6ZzIwQmlYQ3ZTblhXYXNWZ2xIckR6SE9oOUNmdGluLW9rMXh2SG1tZGJsMm5HVFV3S3J2b2JlQ0JCU1E4dE11elRqUEJuQlFCeGw2U2ltMWc?oc=5",
+   "publicado": "2027-01-01T00:15:14+00:00"
+  },
+  {
+   "cultivo": "frutos_rojos",
+   "seccion": "actualidad",
+   "pais": "España",
+   "importancia": 3,
+   "titular": "Agricultores de Huelva reclaman más vigilancia ante los primeros robos de fresa del año",
+   "resumen": "Los productores onubenses solicitan reforzar la seguridad en el campo tras registrarse sustracciones de fresas durante la primera noche del año.",
+   "fuente": "Huelva24",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZlY0NmFCeXFXWGpsRExrR1BLSEI2RXVhVUxSSXZBajFLUWZ0c3RROEpiX2dzUk5DODdqQ3llSkZSZGZxZkUxVjVzN1FaOW9VUGZfY096OFVmSnMwYzFmMy1IMEV2MDlsTGxnXzhiSE95QUxEWHF4SjVveWhTN1dwdkxpZEs5SzlPR2JmTEdETmhaMjhXMWx6X0JLSnhWdEZKWHEwNUd1YUhyelE?oc=5",
+   "publicado": "2027-01-01T18:24:45+00:00"
+  }
+ ],
+ "ia": true,
+ "email_sent": true
+}
